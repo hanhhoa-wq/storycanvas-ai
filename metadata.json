@@ -1,0 +1,5 @@
+{
+  "name": "StoryCanvas AI",
+  "description": "Công cụ chuyên dụng cho các tác giả viết truyện ngắn tạo ảnh trích dẫn (caption) viral, chuẩn SEO Facebook bằng Gemini AI.",
+  "requestFramePermissions": []
+}
